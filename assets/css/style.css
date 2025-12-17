@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo-card {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.todo-card h2 {
+  color: #4a4a4a;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.task-text {
+  font-size: 16px;
+}
+
+.btn-sm {
+  padding: 4px 10px;
+}
+.task {
+  transition: 0.3s;
+}
+
+.task.completed {
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+
+.task.pending {
+  background-color: #fff3cd;
+  color: #664d03;
+}
+
+.task.completed .task-text {
+  text-decoration: line-through;
+}
